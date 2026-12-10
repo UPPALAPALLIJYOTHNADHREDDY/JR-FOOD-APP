@@ -3,6 +3,7 @@ import Header from "./components/Header.jsx";
 import Home from "./pages/Home.jsx";
 import Restaurant from "./pages/Restaurant.jsx";
 import Cart from "./pages/Cart.jsx";
+import Login from "./pages/Login.jsx";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/restaurant/:id" element={<Restaurant />} />
           <Route path="/cart" element={<Cart />} />
+          <Route path="/login" element={<Login />} />
           <Route
             path="*"
             element={

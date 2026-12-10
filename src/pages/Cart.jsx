@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useCart } from "../context/CartContext.jsx";
+import { useAuth } from "../context/AuthContext.jsx";
 import { formatPrice } from "../utils/format.js";
 
 const FREE_DELIVERY_ABOVE = 499;
@@ -9,6 +10,7 @@ const GST_RATE = 0.05;
 
 export default function Cart() {
   const { cart, subtotal, addItem, decreaseItem, removeItem, clearCart } = useCart();
+  const { user } = useAuth();
   const [placedOrder, setPlacedOrder] = useState(null);
 
   // Order placed: show a confirmation instead of the cart.
@@ -112,9 +114,15 @@ export default function Cart() {
               Add {formatPrice(FREE_DELIVERY_ABOVE - subtotal)} more for free delivery.
             </p>
           )}
-          <button type="button" className="btn btn-primary btn-full" onClick={placeOrder}>
-            Place order
-          </button>
+          {user ? (
+            <button type="button" className="btn btn-primary btn-full" onClick={placeOrder}>
+              Place order
+            </button>
+          ) : (
+            <Link to="/login" state={{ from: "/cart" }} className="btn btn-primary btn-full">
+              Log in to place order
+            </Link>
+          )}
         </aside>
       </div>
     </>
