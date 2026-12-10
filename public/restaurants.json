@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "name": "Paradise Biryani House",
+    "cuisines": [
+      "Biryani",
+      "Mughlai"
+    ],
+    "rating": 4.4,
+    "deliveryTime": 35,
+    "costForTwo": 600,
+    "emoji": "🍛",
+    "image":"https://images.unsplash.com/photo-1644677867801-037a2395a5b7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#FDE7C8",
+    "area": "Banjara Hills",
+    "menu": [
+      {
+        "id": "r1-1",
+        "name": "Chicken Dum Biryani",
+        "price": 289,
+        "veg": false,
+        "description": "Slow-cooked with saffron rice and whole spices"
+      },
+      {
+        "id": "r1-2",
+        "name": "Mutton Biryani",
+        "price": 349,
+        "veg": false,
+        "description": "Tender mutton layered with basmati"
+      },
+      {
+        "id": "r1-3",
+        "name": "Veg Biryani",
+        "price": 219,
+        "veg": true,
+        "description": "Seasonal vegetables, mint and fried onions"
+      },
+      {
+        "id": "r1-4",
+        "name": "Chicken 65",
+        "price": 199,
+        "veg": false,
+        "description": "Crisp, spicy starter with curry leaves"
+      },
+      {
+        "id": "r1-5",
+        "name": "Mirchi ka Salan",
+        "price": 79,
+        "veg": true,
+        "description": "Tangy peanut and sesame chilli gravy"
+      },
+      {
+        "id": "r1-6",
+        "name": "Double ka Meetha",
+        "price": 99,
+        "veg": true,
+        "description": "Hyderabadi bread pudding with rabdi"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Udupi Tiffins",
+    "cuisines": [
+      "South Indian",
+      "Breakfast"
+    ],
+    "rating": 4.5,
+    "deliveryTime": 25,
+    "costForTwo": 250,
+    "emoji": "🥞",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#FFF1B8",
+    "area": "Ameerpet",
+    "menu": [
+      {
+        "id": "r2-1",
+        "name": "Masala Dosa",
+        "price": 80,
+        "veg": true,
+        "description": "Crisp dosa with potato masala"
+      },
+      {
+        "id": "r2-2",
+        "name": "Idli (3 pcs)",
+        "price": 60,
+        "veg": true,
+        "description": "Soft idlis with sambar and chutneys"
+      },
+      {
+        "id": "r2-3",
+        "name": "Medu Vada (2 pcs)",
+        "price": 70,
+        "veg": true,
+        "description": "Golden fried lentil doughnuts"
+      },
+      {
+        "id": "r2-4",
+        "name": "Ven Pongal",
+        "price": 75,
+        "veg": true,
+        "description": "Rice and moong dal with pepper and ghee"
+      },
+      {
+        "id": "r2-5",
+        "name": "Rava Kesari",
+        "price": 55,
+        "veg": true,
+        "description": "Semolina sweet with cashews"
+      },
+      {
+        "id": "r2-6",
+        "name": "Filter Coffee",
+        "price": 40,
+        "veg": true,
+        "description": "Strong decoction, hot milk"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pizza Corner",
+    "cuisines": [
+      "Pizza",
+      "Italian"
+    ],
+    "rating": 4.1,
+    "deliveryTime": 30,
+    "costForTwo": 500,
+    "emoji": "🍕",
+    "image": "https://plus.unsplash.com/premium_photo-1667682942148-a0c98d1d70db?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#FFD9D2",
+    "area": "Madhapur",
+    "menu": [
+      {
+        "id": "r3-1",
+        "name": "Margherita Pizza",
+        "price": 199,
+        "veg": true,
+        "description": "Tomato, mozzarella and basil"
+      },
+      {
+        "id": "r3-2",
+        "name": "Farmhouse Pizza",
+        "price": 299,
+        "veg": true,
+        "description": "Capsicum, onion, mushroom and corn"
+      },
+      {
+        "id": "r3-3",
+        "name": "Chicken Tikka Pizza",
+        "price": 349,
+        "veg": false,
+        "description": "Tandoori chicken with onions"
+      },
+      {
+        "id": "r3-4",
+        "name": "Garlic Bread",
+        "price": 129,
+        "veg": true,
+        "description": "Toasted with herb butter"
+      },
+      {
+        "id": "r3-5",
+        "name": "Pasta Alfredo",
+        "price": 249,
+        "veg": true,
+        "description": "Creamy white sauce penne"
+      },
+      {
+        "id": "r3-6",
+        "name": "Choco Lava Cake",
+        "price": 99,
+        "veg": true,
+        "description": "Warm cake with a molten centre"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Burger Barn",
+    "cuisines": [
+      "Burgers",
+      "Fast Food"
+    ],
+    "rating": 3.9,
+    "deliveryTime": 20,
+    "costForTwo": 350,
+    "emoji": "🍔",
+    "image":"https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?q=80&w=1115&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#FFE2B0",
+    "area": "Gachibowli",
+    "menu": [
+      {
+        "id": "r4-1",
+        "name": "Aloo Tikki Burger",
+        "price": 99,
+        "veg": true,
+        "description": "Spiced potato patty with mint mayo"
+      },
+      {
+        "id": "r4-2",
+        "name": "Chicken Zinger Burger",
+        "price": 179,
+        "veg": false,
+        "description": "Crunchy fried chicken fillet"
+      },
+      {
+        "id": "r4-3",
+        "name": "Cheese Fries",
+        "price": 119,
+        "veg": true,
+        "description": "Fries with a hot cheese sauce"
+      },
+      {
+        "id": "r4-4",
+        "name": "Peri Peri Wings (6 pcs)",
+        "price": 199,
+        "veg": false,
+        "description": "Tossed in peri peri seasoning"
+      },
+      {
+        "id": "r4-5",
+        "name": "Cold Coffee",
+        "price": 109,
+        "veg": true,
+        "description": "Blended with ice cream"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Dragon Bowl",
+    "cuisines": [
+      "Chinese",
+      "Asian"
+    ],
+    "rating": 4.0,
+    "deliveryTime": 40,
+    "costForTwo": 450,
+    "emoji": "🥡",
+    "image": "https://plus.unsplash.com/premium_photo-1661432479675-595fc5f16219?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#E7EFD2",
+    "area": "Kondapur",
+    "menu": [
+      {
+        "id": "r5-1",
+        "name": "Veg Hakka Noodles",
+        "price": 169,
+        "veg": true,
+        "description": "Wok-tossed noodles with crunchy veg"
+      },
+      {
+        "id": "r5-2",
+        "name": "Chicken Fried Rice",
+        "price": 199,
+        "veg": false,
+        "description": "Egg and chicken fried rice"
+      },
+      {
+        "id": "r5-3",
+        "name": "Gobi Manchurian",
+        "price": 159,
+        "veg": true,
+        "description": "Crisp cauliflower in a tangy sauce"
+      },
+      {
+        "id": "r5-4",
+        "name": "Chilli Chicken",
+        "price": 229,
+        "veg": false,
+        "description": "Dry chicken with peppers and onions"
+      },
+      {
+        "id": "r5-5",
+        "name": "Hot and Sour Soup",
+        "price": 119,
+        "veg": true,
+        "description": "Peppery, tangy vegetable soup"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Green Leaf Salads",
+    "cuisines": [
+      "Healthy",
+      "Salads"
+    ],
+    "rating": 4.6,
+    "deliveryTime": 25,
+    "costForTwo": 400,
+    "emoji": "🥗",
+    "image":"https://images.unsplash.com/photo-1767277672167-18105701959b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#D8F0DC",
+    "area": "Jubilee Hills",
+    "menu": [
+      {
+        "id": "r6-1",
+        "name": "Greek Salad",
+        "price": 189,
+        "veg": true,
+        "description": "Cucumber, olives, feta and tomato"
+      },
+      {
+        "id": "r6-2",
+        "name": "Quinoa Power Bowl",
+        "price": 249,
+        "veg": true,
+        "description": "Quinoa, chickpeas, avocado and greens"
+      },
+      {
+        "id": "r6-3",
+        "name": "Seasonal Fruit Bowl",
+        "price": 149,
+        "veg": true,
+        "description": "Freshly cut fruit with chaat masala"
+      },
+      {
+        "id": "r6-4",
+        "name": "Paneer Wrap",
+        "price": 179,
+        "veg": true,
+        "description": "Grilled paneer and veggies in a wheat wrap"
+      },
+      {
+        "id": "r6-5",
+        "name": "Cold-Pressed Juice",
+        "price": 129,
+        "veg": true,
+        "description": "Orange, carrot and ginger"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Tandoor Nights",
+    "cuisines": [
+      "North Indian",
+      "Tandoor"
+    ],
+    "rating": 4.3,
+    "deliveryTime": 45,
+    "costForTwo": 700,
+    "emoji": "🍗",
+    "image":"https://images.unsplash.com/photo-1613160773567-d8ab62eb2cf5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#F8D7C4",
+    "area": "Begumpet",
+    "menu": [
+      {
+        "id": "r7-1",
+        "name": "Butter Chicken",
+        "price": 329,
+        "veg": false,
+        "description": "Smoky chicken in a creamy tomato gravy"
+      },
+      {
+        "id": "r7-2",
+        "name": "Paneer Butter Masala",
+        "price": 279,
+        "veg": true,
+        "description": "Soft paneer in a rich makhani sauce"
+      },
+      {
+        "id": "r7-3",
+        "name": "Garlic Naan",
+        "price": 49,
+        "veg": true,
+        "description": "Tandoor-baked with garlic and butter"
+      },
+      {
+        "id": "r7-4",
+        "name": "Tandoori Chicken (Half)",
+        "price": 299,
+        "veg": false,
+        "description": "Yoghurt-marinated, charred in the tandoor"
+      },
+      {
+        "id": "r7-5",
+        "name": "Dal Makhani",
+        "price": 219,
+        "veg": true,
+        "description": "Black lentils simmered overnight"
+      },
+      {
+        "id": "r7-6",
+        "name": "Gulab Jamun (2 pcs)",
+        "price": 89,
+        "veg": true,
+        "description": "Warm, syrup-soaked dumplings"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sweet Tooth Bakery",
+    "cuisines": [
+      "Desserts",
+      "Bakery"
+    ],
+    "rating": 4.7,
+    "deliveryTime": 20,
+    "costForTwo": 300,
+    "emoji": "🍰",
+    "image":"https://images.unsplash.com/photo-1654692995371-c9baf9d72059?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "tint": "#F6D9EA",
+    "area": "Kukatpally",
+    "menu": [
+      {
+        "id": "r8-1",
+        "name": "Chocolate Truffle Slice",
+        "price": 129,
+        "veg": true,
+        "description": "Dense dark chocolate cake"
+      },
+      {
+        "id": "r8-2",
+        "name": "Brownie with Ice Cream",
+        "price": 149,
+        "veg": true,
+        "description": "Warm brownie, vanilla scoop"
+      },
+      {
+        "id": "r8-3",
+        "name": "Red Velvet Cupcake",
+        "price": 89,
+        "veg": true,
+        "description": "Cream cheese frosting"
+      },
+      {
+        "id": "r8-4",
+        "name": "Rasmalai (2 pcs)",
+        "price": 119,
+        "veg": true,
+        "description": "Soft cheese discs in saffron milk"
+      },
+      {
+        "id": "r8-5",
+        "name": "Mango Shake",
+        "price": 129,
+        "veg": true,
+        "description": "Thick shake with real mango"
+      }
+    ]
+  }
+]
