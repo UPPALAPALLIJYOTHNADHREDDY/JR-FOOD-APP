@@ -50,7 +50,7 @@ export default function Restaurant() {
 
       <section className="restaurant-head">
         <div className="restaurant-art" style={{ backgroundColor: restaurant.tint }} aria-hidden="true">
-          {restaurant.emoji}
+          {restaurant.image ? <img src={restaurant.image} alt="" /> : restaurant.emoji}
         </div>
         <div>
           <h1>{restaurant.name}</h1>
